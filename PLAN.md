@@ -6,10 +6,10 @@
 ## שלב 0 — הקמה
 - [x] תיקיית פרויקט + מאגר git מקומי
 - [x] מסמכי תכנון: README, PLAN, DECISIONS
-- [ ] commit ראשון
-- [ ] מאגר ב-GitHub + חיבור (remote)
-- [ ] התקנת Node.js
-- [ ] פרויקט Vite + React + TypeScript, ספריות, Vitest, RTL
+- [x] commit ראשון
+- [x] מאגר ב-GitHub + חיבור (remote)
+- [x] סביבת Docker: `Dockerfile` + `docker-compose.yml` (Node רץ בקונטיינר, לא במחשב)
+- [x] פרויקט Vite + React + TypeScript, ספריות, Vitest, RTL
 
 **סיום:** דף ריק עולה, בדיקה ריקה עוברת, הקוד ב-GitHub.
 

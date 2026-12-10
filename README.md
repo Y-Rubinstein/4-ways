@@ -18,4 +18,13 @@ TypeScript · React + Vite · CodeMirror 6 · acorn · Web Worker · Recharts ·
 
 ## הרצה
 
-יתווסף בסוף שלב 0.
+הכול רץ ב-Docker, ואין צורך להתקין Node במחשב. Docker Desktop צריך לפעול.
+
+```
+docker compose run --rm app npm ci   # התקנת ספריות (פעם ראשונה, ואחרי כל שינוי ב-package.json)
+docker compose up -d                 # שרת פיתוח: http://localhost:5173
+docker compose run --rm app npm test # הרצת הבדיקות
+docker compose down                  # עצירה
+```
+
+הוספת ספרייה: `docker compose run --rm app npm install <name>`
